@@ -1,0 +1,11 @@
+# data stays local
+*.exl
+*.txt
+!requirements.txt
+*.xlsx
+*.json
+*.rar
+*.zip
+output/
+numbers.json
+__pycache__/
